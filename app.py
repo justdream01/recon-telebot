@@ -5,7 +5,7 @@ import zipfile
 import telebot
 import tempfile
 import dns.resolver
-BOT_TOKEN = "8188129646:AAHCXZ6A43mz9PP9qlQnmX_AkDRiuvM5oVQ"
+BOT_TOKEN = "bot_token"
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # تحميل الأدوات (subfinder, httpx, waybackurls)
